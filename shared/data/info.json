@@ -1,0 +1,133 @@
+{
+  "longitude": 74.2784886,
+  "input_id": "fc443c47-f698-410a-80f2-24f37d447971",
+  "link": "https://www.google.com/maps/place/Online+lawyer/data=!4m7!3m6!1s0x39191ddb67a9b171:0xf7b7e55085050f63!8m2!3d31.6250683!4d74.2784886!16s%2Fg%2F11vbssd3l0!19sChIJcbGpZ9sdGTkRYw8FhVDlt_c?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "17849987782098095971",
+  "title": "Online lawyer",
+  "categories": [
+    "Lawyers association"
+  ],
+  "category": "Lawyers association",
+  "address": "Session court, Lajpat road shahdara, Chattha Park Shahdara Town, Lahore, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "Open 24 hours"
+    ],
+    "Monday": [
+      "Open 24 hours"
+    ],
+    "Saturday": [
+      "Open 24 hours"
+    ],
+    "Sunday": [
+      "Open 24 hours"
+    ],
+    "Thursday": [
+      "Open 24 hours"
+    ],
+    "Tuesday": [
+      "Open 24 hours"
+    ],
+    "Wednesday": [
+      "Open 24 hours"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 333 4221074",
+  "plus_code": "J7GH+29 Lahore, Pakistan",
+  "review_count": 2,
+  "review_rating": 5,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 2
+  },
+  "latitude": 31.6250683,
+  "longtitude": 74.2784886,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcVy_s28Q8h4y__HA4iOa9pqWicaH91hm_3OL5JPWgyTVaRmA6GdpFaKwEpu8WhjDMPP3Js924P2SEx1Ll4kjf7miFLdsiluD_vL7azEUqJ6ZlAnrng-8FJCZK-UEqGvIXmF-HAgQ=w408-h906-k-no",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x39191ddb67a9b171:0xf7b7e55085050f63",
+  "street_view_url": "",
+  "place_id": "ChIJcbGpZ9sdGTkRYw8FhVDlt_c",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "103261370357267778233",
+    "name": "Online lawyer (Owner)",
+    "link": "https://www.google.com/maps/contrib/103261370357267778233"
+  },
+  "complete_address": {
+    "borough": "Chattha Park Shahdara Town",
+    "street": "Session court, Lajpat road shahdara",
+    "city": "Lahore",
+    "postal_code": "",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [
+    {
+      "Name": "Abrar Shah",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJ47gppcjKQkaCmYT34v88OilyRbkgErzAGaapY-dgGkiaaaA=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "I had problem to register a police report, they helped me to approach CCPO office and and a single phone call did the task. Thanks for making things easier for lay man who have no knowledge about legal procedures.",
+      "Images": null,
+      "When": "3 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSURac3ZQUy1BRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/102287864370825619089/reviews?hl=en-US",
+      "posted_at_unix_micros": 1695871034321241,
+      "updated_at_unix_micros": 1695871034321241,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I had problem to register a police report, they helped me to approach CCPO office and and a single phone call did the task. Thanks for making things easier for lay man who have no knowledge about legal procedures.",
+      "text_translated": "",
+      "reply_text_original": "Thanks for your compliments.In a law procedure feel any problem you may call any time for assistance ",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1695875925000000,
+      "reply_updated_at_unix_micros": 1695875925000000,
+      "published_at": "2023-09-28T03:17:14.321241Z"
+    },
+    {
+      "Name": "Tufail Hussain",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJUGiXgmKO65YUdx1W9tSukdL3ammiLvc7IJ3BZUcqpaLSzeA=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Good job.",
+      "Images": null,
+      "When": "3 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSURaOHFMOGFnEAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/115063406027329036464/reviews?hl=en-US",
+      "posted_at_unix_micros": 1695879371198745,
+      "updated_at_unix_micros": 1695879371198745,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Good job.",
+      "text_translated": "",
+      "reply_text_original": "Thanks for compliments ",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1695880207000000,
+      "reply_updated_at_unix_micros": 1695880207000000,
+      "published_at": "2023-09-28T05:36:11.198745Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
